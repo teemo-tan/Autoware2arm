@@ -35,7 +35,7 @@ jobs:
       - name: Pull, Tag and Push
         run: |
           # 依然使用最稳妥的 latest-cuda，一旦成功你可以随意换 tag
-          SOURCE_IMAGE="docker pull ghcr.io/autowarefoundation/autoware:universe-sensing-perception-devel-cuda-20260109@sha256:37b7d5fc8cf96eb9f85610c185dea446488f35af7f674bbbed09cc9187e658c0"
+          SOURCE_IMAGE="ghcr.io/autowarefoundation/autoware:universe-sensing-perception-devel-cuda-20260109@sha256:37b7d5fc8cf96eb9f85610c185dea446488f35af7f674bbbed09cc9187e658c0"
           TARGET_IMAGE="crpi-d3y3qro9com2p9eo.cn-hangzhou.personal.cr.aliyuncs.com/my-autoware-jocker/autoware2arm:20260109"
           
           echo "Step 1: Pulling from GHCR (Authenticated)..."
